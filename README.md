@@ -65,8 +65,6 @@ Once this script works:
 ## Contributing
 Contributions welcome. Please open issues or PRs for improvements, bug fixes, or updates to supported providers.
 
-## License
-Specify the project license here (e.g., MIT). Add a LICENSE file to the repo if you haven't already.
 
 ## References
 - IBM Quantum / Qiskit documentation — link to official docs for authentication and provider usage.
